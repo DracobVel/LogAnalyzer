@@ -1,0 +1,5 @@
+INFO User login
+ERROR Failed to load config
+INFO User logout
+WARN Low memory
+ERROR Disk timeout
